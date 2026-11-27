@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Travel Gallery</h1>
+
+  <main class="gallery">
+    <!-- Inline styles provide the different gradient colours required by the exam. -->
+    <div class="tile" style="background: linear-gradient(135deg, #39c6a5, #17649a)">Mountain</div>
+    <div class="tile" style="background: linear-gradient(135deg, #20c6d5, #5269df)">Beach</div>
+    <div class="tile" style="background: linear-gradient(135deg, #43a82d, #a8e45b)">Forest</div>
+    <div class="tile" style="background: linear-gradient(135deg, #ff8b18, #ffd500)">Desert</div>
+    <div class="tile" style="background: linear-gradient(135deg, #593b83, #3d5e91)">City</div>
+    <div class="tile" style="background: linear-gradient(135deg, #08c7e9, #0877ef)">Lake</div>
+  </main>
+
+  <!-- The hidden class keeps the lightbox invisible when the page first loads. -->
+  <div id="lightbox" class="lightbox hidden">
+    <span id="closeButton" class="close" role="button" tabindex="0" aria-label="Close">&times;</span>
+    <div id="bigTile" class="big-tile"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
